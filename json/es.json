@@ -350,6 +350,8 @@
     "for_graf_eje_y2": "EJE Y secundario: Etiqueta",
     "for_graf_n_series": "Nº de series:",
     "for_graf_leyenda": "Leyenda",
+    "for_graf_btn_exportar_png": "Exportar a PNG",
+    "for_graf_error_exportar_png": "No se ha encontrado la gráfica en la hoja para exportarla.",
     "for_graf_serie": "Serie",
     "for_graf_serie_nombre": "Nombre",
     "for_graf_serie_tabla": "Tabla de valores",
